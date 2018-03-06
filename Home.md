@@ -7,6 +7,7 @@ Blog can be found [here](https://antlrnlp.wordpress.com/).
 ### On mac/linux
 
 git clone https://github.com/emilycoleman/ANTLRnlp.git
+
 cd ANTLRnlp
 
 ./gradlew build
