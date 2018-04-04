@@ -2,7 +2,11 @@ ANTLRnlp is an undergraduate capstone project. Phase one is programming an appli
 
 Blog can be found [here](https://antlrnlp.wordpress.com/).
 
+## Download the .jar
+To jump right in to using ANTLRnlp, [download the jar](https://github.com/emilycoleman/ANTLRnlp/releases).
+
 ## Build instructions
+To play around with my source code or test out the most recent version of ANTLRnlp, download and build my project with these instructions.
 
 ### On mac/linux
 
